@@ -1,33 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:layout_margin="20dp"
-    android:padding="20dp"
+    android:padding="24dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:background="#F5F5F5"
     tools:context=".ui.Form_contact">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Contact"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="24dp" />
 
     <EditText
         android:id="@+id/nom"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="@string/nom"/>
-
+        android:hint="@string/nom"
+        android:inputType="textPersonName"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp" />
 
     <EditText
         android:id="@+id/numeroTel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="@string/numerotel"/>
+        android:hint="@string/numerotel"
+        android:inputType="phone"
+        android:padding="14dp"
+        android:layout_marginBottom="24dp" />
 
     <Button
         android:id="@+id/submit"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/submit"/>
+        android:text="@string/submit"
+        android:backgroundTint="#6200EE"
+        android:textColor="#FFFFFF"
+        android:padding="12dp" />
 
 </LinearLayout>

@@ -52,7 +52,7 @@ public class Liste_contact extends AppCompatActivity {
             }
         }
 
-        contactAdapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, Database.contactList);
+        contactAdapter = new ArrayAdapter<>(this, android.R.layout.simple_expandable_list_item_1 ,Database.contactList);
         listView.setAdapter(contactAdapter);
 
 

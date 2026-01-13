@@ -35,6 +35,6 @@ public class Contact {
 
     @Override
     public String toString(){
-        return id + " : " + name + " - " + phone;
+        return "ID : "+id + " -> Name : " + name + " | Phone: " + phone;
     }
 }
